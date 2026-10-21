@@ -1,0 +1,6 @@
+{
+  "name": "FOODIE - Gourmet Food Delivery",
+  "description": "Order delicious meals from your favorite local kitchens delivered fresh to your doorstep with love and speed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
